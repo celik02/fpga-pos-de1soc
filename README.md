@@ -146,6 +146,13 @@ Pin assignments are already configured in `Proje.qsf` for the DE1-SoC (Rev C/D).
 
 ---
 
+## Authors
+
+- **Emrullah Celik**
+- **Mehmet Ali Pelit**
+
+---
+
 ## License
 
 This project is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](https://creativecommons.org/licenses/by-nc-nd/4.0/).
