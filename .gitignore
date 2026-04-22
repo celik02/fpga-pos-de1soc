@@ -1,0 +1,49 @@
+# Quartus build output
+db/
+incremental_db/
+hc_output/
+output_files/
+simulation/modelsim/
+simulation/qsim/
+
+# Quartus generated reports and logs
+*.rpt
+*.smsg
+*.summary
+*.htm
+*.jdi
+*.pin
+*.done
+*.flow.rpt
+*.eda.rpt
+*.map.rpt
+*.fit.rpt
+*.asm.rpt
+*.sta.rpt
+*.log
+
+# Quartus workspace and programmer files
+*.qws
+*.cdf
+*.sld
+*.qdf
+
+# Compiled bitstream (regenerate from source)
+*.sof
+*.pof
+
+# Backup files
+*.bak
+
+# Auto-generated pin model dump
+c5_pin_model_dump.txt
+
+# Simulation waveform files
+*.vwf
+
+# Block symbol files (auto-generated)
+*.bsf
+
+# OS
+.DS_Store
+Thumbs.db
